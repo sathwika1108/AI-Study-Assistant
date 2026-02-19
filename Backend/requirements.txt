@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+python-jose
+passlib[bcrypt]
+pypdf
+ollama
+requests
+beautifulsoup4
+langchain
+langchain-google-genai
+langchain-openai
+python-multipart
+python-dotenv

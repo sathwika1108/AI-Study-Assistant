@@ -1,0 +1,58 @@
+{
+  "id": 1,
+  "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+  "title": "Alan Turing",
+  "summary": "Alan Mathison Turing was an English mathematician, computer scientist, logician, cryptanalyst, philosopher and theoretical biologist.",
+  "key_entities": {
+    "people": [
+      "Alan Turing",
+      "Alonzo Church"
+    ],
+    "organizations": [
+      "University of Cambridge",
+      "Bletchley Park"
+    ],
+    "locations": [
+      "United Kingdom"
+    ]
+  },
+  "sections": [
+    "Early life and education",
+    "Cryptanalysis",
+    "Computing machinery and intelligence",
+    "Legacy"
+  ],
+  "quiz": [
+    {
+      "question": "What role is Alan Turing most known for during World War II?",
+      "options": [
+        "Designing fighter aircraft",
+        "Breaking encrypted German communications",
+        "Developing radar hardware",
+        "Leading naval missions"
+      ],
+      "answer": "Breaking encrypted German communications",
+      "difficulty": "easy",
+      "explanation": "The article describes Turing's key work in cryptanalysis at Bletchley Park."
+    },
+    {
+      "question": "Which concept is directly associated with Turing's foundational computer science work?",
+      "options": [
+        "Turing machine",
+        "Neural coding theorem",
+        "Relativity equation",
+        "Heliocentric model"
+      ],
+      "answer": "Turing machine",
+      "difficulty": "medium",
+      "explanation": "The page credits Turing with foundational theoretical work including the Turing machine."
+    }
+  ],
+  "related_topics": [
+    "Cryptography",
+    "Enigma machine",
+    "Computability theory",
+    "History of computing",
+    "Artificial intelligence"
+  ]
+}
